@@ -1,0 +1,12 @@
+{
+  "name": "enc-cli",
+  "version": "0.1.0",
+  "description": "Simple encrypt/decrypt CLI",
+  "bin": {
+    "enc": "./enc.js"
+  },
+  "main": "enc.js",
+  "keywords": ["encrypt", "decrypt", "cli", "crypto"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
